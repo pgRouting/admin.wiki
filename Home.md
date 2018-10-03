@@ -2,6 +2,7 @@ Welcome to the pgRouting Organization wiki!
 
 **pgRouting is an [OSGeo Community](https://www.osgeo.org/projects/pgrouting/) Open Source library extension for routing on a geospatialy enabled (with PostGIS) PostgreSQL database**
 
+
 Our main page: https://pgrouting.org/
 
 * pgRouting - [documentation](https://docs.pgrouting.org) - [repository](https://github.com/pgRouting/pgrouting)
@@ -12,8 +13,10 @@ Our main page: https://pgrouting.org/
 ## Adminstration
 
 ### PSC
-    
-**Due to members inactivity the project steering committee is currently not operating.**
+
+[Jun 12, 2013](https://github.com/pgRouting/website/commit/c2c0574e329238129f1eec88dae145cf40b855db)
+ **Due to members inactivity the project steering committee is currently not operating.**
+
 
 ### Projects
 
