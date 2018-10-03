@@ -1,4 +1,4 @@
-# pgRouting: Release of pgRoutingLayer 3.0
+# pgRouting RFC 2: Release of pgRoutingLayer 3.0
 
 | Item | value
 | --- | ---
