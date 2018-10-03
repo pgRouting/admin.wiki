@@ -15,5 +15,5 @@ Our main page: https://pgrouting.org/
 
 ## RFC
 
-- [[RFC1]]
+- [[RFC 1: Technical Steering Committee Guidelines|RFC1]]
 - [[RFC 2: Release of pgRoutingLayer 3.0.0 | RFC2]]
