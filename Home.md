@@ -12,3 +12,8 @@ Our main page: https://pgrouting.org/
 ## Adminstration
 
 - [[pgRoutingLayer]]
+
+## RFC
+
+- [[RFC1]]
+- [[RFC2]]
