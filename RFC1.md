@@ -1,4 +1,4 @@
-# pgRouting RFC 1: Release of pgRoutingLayer 3.0
+# pgRouting RFC 1: Technical Steering Committee Guidelines
 
 | Item | value
 | --- | ---
