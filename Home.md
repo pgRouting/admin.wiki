@@ -11,9 +11,15 @@ Our main page: https://pgrouting.org/
 
 ## Adminstration
 
+### PSC
+    
+**Due to members inactivity the project steering committee is currently not operating.**
+
+### Projects
+
 - [[pgRoutingLayer]]
 
-## RFC
+### RFC
 
 - [[RFC 1: Technical Steering Committee Guidelines|RFC1]]
 - [[RFC 2: Release of pgRoutingLayer 3.0.0 | RFC2]]
