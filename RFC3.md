@@ -30,7 +30,7 @@ References
 - [creating releases](https://help.github.com/articles/creating-releases/)
 - [tagging basics](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
 - [git tag](https://git-scm.com/docs/git-tag)
-- [git verify-tag]https://git-scm.com/docs/git-verify-tag)
+- [git verify-tag](https://git-scm.com/docs/git-verify-tag)
 
 ** Naming conventions **
 - Current release: `v<M>.<m>.<p>`
