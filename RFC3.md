@@ -1,4 +1,4 @@
-# pgRouting RFC 2: Handling releases and branches on pgRouting
+# pgRouting RFC 3: Handling releases and branches on pgRouting
 
 | Item | value
 | --- | ---
