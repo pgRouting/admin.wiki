@@ -32,29 +32,90 @@ References
 - [git tag](https://git-scm.com/docs/git-tag)
 - [git verify-tag](https://git-scm.com/docs/git-verify-tag)
 
-** Naming conventions **
-- Current release: `v<M>.<m>.<p>`
-- Next Mayor: `v<M+1>.0.0`
-- Next Patch: ``v<M>.<m>.<p+1>`
-- Next micro: ``v<M>.<m+1>.<0>`
-Next release: 
-  - `<mayor>`: 2
-  - `<minor>`: 6
-  - `<micro>`: 1
-  - `v<mayor + 1>.<max minor>.<max micro>0.0`: 3.0.0
-  - `<mayor - 1>`: 1
-  - `<minor>`: 6
-  - `<micro>`: 1
+**Naming conventions**
+- _Current release_: `v<M>.<m>.<p>`
+- _Next Mayor_: `v<M + 1>.0.0`
+- _Next minor_: `v<M>.<m + 1>.<0>`
+- _Next Patch_: `v<M>.<m>.<p + 1>`
 
-**Micro releases**
-- purpose: fix `code` bugs.
-- commits: In one commit
-- Back port to:
-  - v<mayor>.<minor>. 
-  - v<mayor-1>.
+### Patch releases
+- purpose: fix code bugs in **official** functions.
+- commits: **In one commit**
+- Do in:
+  - _Current release_ `v<M>.<m>.<p>`
+    - Create a Next patch`v<M>.<m>.<p + 1>`
+  - Back port to:
+    - For all minors <m> within 2 years: `v<M>.<m>.<p>`
+       - Create a next patch `v<M>.<m>.<p + 1>`
+- Create tags:
+  - starting from the lowest version up to the _current release_.
+  - preferably on the same day (because of the way GitHub marks the latest release)
 
-Mayor release:
-From last MinorMayor.minor.micro release
+**Example**: if v3.2.1 has a bug
+- fix is on v3.2.2 with commit number `xxxxxxxx`
+- back port to: v3.1.p creating v3.1.p+1 (if it has the same bug)
+- back port to: v3.0.p creating v3.0.p+1 (if it has the same bug)
+- back port to: v2.6.p creating v2.6.p+1 (if it has the same bug and is within 2 years)
+- back port to: v2.5.p creating v2.5.p+1 (if it has the same bug and is within 2 years)
+- tags are created in this order: v2.0.p+1 then v2.1.p+1 then v3.2.2
+
+**Back Porting**
+- After pumping up the version:
+  - `git cherry-pick xxxxxxxx`
+
+References
+- [git cherry-pick](https://git-scm.com/docs/git-cherry-pick)
+
+
+### Minor releases
+- Purpose:
+  - Add experimental functions.
+  - Add proposed functions.
+  - Deprecate functions.
+  - Move up from experimental to proposed functions
+    - Normally because a code changes that include:
+      - fixing bugs of experimental or proposed functions
+      - Adding tests
+- Commits: As many as needed
+- No back porting is performed.
+
+### Mayor releases
+- purpose
+  - Move up experimental functions to proposed functions 
+  - Move up proposed functions to official functions
+  - Remove deprecated functions, add them to legacy file(s)
+- Commits: As many as needed
+- No back porting is performed.
+
+### Releases plan
+
+- Every 2 years have a **Mayor** release
+  - _Proposed_ functions moves up to **official**
+  - _experimental_ functions moves up to **official**
+  - Remove deprecated functions
+- Every 6 months (March, September, March) within the 2 years have a **Minor** release
+  - _experimental_ functions moves up to _Proposed_
+  - _Proposed_ functions moves down to _experimental_
+  - add new _experimental_ or _Proposed_ functions
+  - Deprecate functions
+- March releases:
+    - Adds GSoC previous year functions as Experimental
+
+
+Example:
+
+| Release | kind | date | 
+| ---- | ------ | ------- 
+| v3.0.0 | Mayor | September 2019 
+| v3.1.0 | Minor | March 2020
+| v3.2.0 | Minor | September 2020
+| v3.3.0 | Minor | March 2021
+| v4.0.0 | Mayor | September 2021
+
+
+
+
+
 
 ### Branches
 
