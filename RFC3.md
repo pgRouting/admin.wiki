@@ -155,7 +155,7 @@ Example:
 | master | The next patch release
 | develop | The next release (minor or major)
 | gh-pages | documentation
-| release/v<M>.<m> | Temporary (could be permanent while supported?) branches created for patch releases
+| `release/v<M>.<m>` | Temporary (could be permanent while supported?) branches created for patch releases
 
 
 
