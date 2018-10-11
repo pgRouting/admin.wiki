@@ -63,9 +63,10 @@ References
 - Fix previous Major:
   - back port **is not done** to `v3.3.p` because `pgr_foo` **is not official** in this version
     - do the back port if the bug fix is for a security bug
+    - do the back port if the function is **official**
   - back port **is not done** to `v3.2.p` because it is not the last minor
   - back port **is not done** to: `v2.6.p` because is not the last Major
-- tags are created in this order: v3.3.p+1` `v4.0.p+1` `v4.1.p+1` being the last tag to create `v4.2.2`
+- tags are created in this order: `v3.3.p+1` `v4.0.p+1` `v4.1.p+1` being the last tag to create `v4.2.2`
 
 
 
