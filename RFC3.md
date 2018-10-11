@@ -54,6 +54,8 @@ References
 - Create tags:
   - starting from the lowest version up to the _current release_ (because of the way GitHub marks the latest release)
   - **On the same day all tags that apply**.
+- Do not need `-alpha` `-beta` `-rc` labels
+
 
 **Example**: if v4.2.1 has a "non security bug" in an official function `pgr_foo` in v4.2 but not official in v.3.3
 - fix is on `v4.2.2` with commit number `xxxxxxxx`
@@ -101,6 +103,7 @@ References
 - Commits: As many as needed
 - No back porting is performed.
 - **No official functions added**
+- create an `-rc` release before the finial minor release is done
 
 ### Major releases
 - purpose
@@ -109,6 +112,7 @@ References
   - Remove deprecated functions, add them to legacy file(s)
 - Commits: As many as needed
 - No back porting is performed.
+- create an `-alpha`, `-beta`, `-rc` releases (as many as needed) before the final Major release is done
 
 ### Releases plan
 
