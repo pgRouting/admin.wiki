@@ -22,7 +22,7 @@ As we move forward to version 3.0, and internally is reaching a more stable stat
 
 - Examples:
   - [v2.6.1](https://github.com/pgRouting/pgrouting/releases/tag/v2.6.1)
-  - [v2.5.0-rc]v(https://github.com/pgRouting/pgrouting/releases/tag/v2.5.0-rc)
+  - [v2.5.0-rc](https://github.com/pgRouting/pgrouting/releases/tag/v2.5.0-rc)
   - v3.0.0-dev (no tag is created)
 
 References
