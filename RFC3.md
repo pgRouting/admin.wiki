@@ -6,6 +6,22 @@
 | Author(s) | Vicky Vergara
 | Status | WIP
 
+Table of Contents
+=================
+
+* [pgRouting RFC 3: Handling releases and branches on pgRouting](#pgrouting-rfc-3-handling-releases-and-branches-on-pgrouting)
+   * [Summary](#summary)
+   * [Details](#details)
+      * [Naming](#naming)
+      * [Patch releases](#patch-releases)
+      * [Minor releases](#minor-releases)
+      * [Major releases](#major-releases)
+   * [Releases plan](#releases-plan)
+      * [Proposed dates:](#proposed-dates)
+   * [Branches](#branches)
+      * [Main repository branches](#main-repository-branches)
+      * [GSoC Repository &amp; Branches](#gsoc-repository--branches)
+
 ## Summary
 This document proposes how to proceed on:
 - Handling releases and branches for the [pgRouting](https://github.com/pgRouting/pgrouting) repository.
@@ -114,7 +130,7 @@ References
 - No back porting is performed.
 - create an `-alpha`, `-beta`, `-rc` releases (as many as needed) before the final Major release is done
 
-### Releases plan
+## Releases plan
 
 - Every 2 years have a **Major** release
   - _Proposed_ functions moves up to **official**
@@ -133,7 +149,7 @@ References
 - Once a Major release is out, support for previous release is done on the last minor-patch
 - Supporting releases is done only to the last 2 Majors, only in the last micro-patch for bug fixes on the official functions
 
-Example:
+### Proposed dates:
 
 | Release | kind | release date | patch support ends
 | ---- | ------ | ------- | ----------
@@ -153,7 +169,9 @@ Example:
 | 5 | September 2023 | September 2027
 
 
-### Branches
+## Branches
+
+### Main repository branches
 
 | branch | contains
 | -------|---------|
@@ -162,5 +180,9 @@ Example:
 | gh-pages | documentation
 | `release/v<M>.<m>` | Temporary (could be permanent while supported?) branches created for patch releases
 
+### GSoC Repository & Branches
 
+Normally during GSoc the main repository gets full of branches for students to use.
 
+Have a **pgrouting-GSoC** repository where the students can make their PR to.
+That repository would work also for saving their tags once the program is finished
