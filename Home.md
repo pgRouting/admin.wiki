@@ -25,3 +25,4 @@ Our main page: https://pgrouting.org/
 ### RFC
 
 - [[RFC 1: Technical Steering Committee Guidelines|RFC1]]
+- [[RFC 2: Handling releases and branches on pgRouting |RFC2]]
