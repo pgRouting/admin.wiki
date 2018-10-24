@@ -1,15 +1,15 @@
-# pgRouting RFC 3: Handling releases and branches on pgRouting
+# pgRouting RFC 2: Handling releases and branches on pgRouting
 
 | Item | value
 | --- | ---
 | RFC 3 | Handling releases and branches on pgRouting
 | Author(s) | Vicky Vergara
-| Status | WIP
+| Status | waiting for feedback
 
 Table of Contents
 =================
 
-* [pgRouting RFC 3: Handling releases and branches on pgRouting](#pgrouting-rfc-3-handling-releases-and-branches-on-pgrouting)
+* [pgRouting RFC 2: Handling releases and branches on pgRouting](#pgrouting-rfc-3-handling-releases-and-branches-on-pgrouting)
    * [Summary](#summary)
    * [Details](#details)
       * [Naming](#naming)
