@@ -2,7 +2,7 @@
 
 | Item | value
 | --- | ---
-| RFC 3 | Handling releases and branches on pgRouting
+| RFC 2 | Handling releases and branches on pgRouting
 | Author(s) | Vicky Vergara
 | Status | waiting for feedback
 
