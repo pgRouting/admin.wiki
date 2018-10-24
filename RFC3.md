@@ -47,7 +47,7 @@ also most of our functions have optional parameters
 - Use positional parameters on the compulsory parameters
 - Use named parameters on the optional parameters
 
-### With this proposal, from the user point of view
+## With this proposal, from the user point of view
 For this signatures
 ```
 pgr_aStar(edges_sql, from_vid,  to_vid  [, directed] [, heuristic] [, factor] [, epsilon])
@@ -61,7 +61,7 @@ factor => 1
 epsilon => 1
 ```
 
-These calls are valid:
+### These calls are valid:
 
 **Example 1** The optional parameters have their default value
 
