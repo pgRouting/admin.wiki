@@ -7,6 +7,21 @@
 | Status | Waiting for feedback
 | Date | October 24, 2018
 
+Table of Contents
+=================
+
+* [pgRouting RFC 3: Positional and named parameters on pgRouting functions](#pgrouting-rfc-3-positional-and-named-parameters-on-pgrouting-functions)
+* [Summary](#summary)
+* [Details](#details)
+   * [PostgreSQL](#postgresql)
+* [pgRouting](#pgrouting)
+   * [Proposal:](#proposal)
+   * [With this proposal, from the user point of view](#with-this-proposal-from-the-user-point-of-view)
+      * [These calls are valid:](#these-calls-are-valid)
+      * [These calls are invalid:](#these-calls-are-invalid)
+   * [Developers steps to take:](#developers-steps-to-take)
+
+
 # Summary
 
 This document proposes how to proceed on:
