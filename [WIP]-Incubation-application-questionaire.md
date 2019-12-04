@@ -7,12 +7,26 @@ Original links:
 1. Please describe your Project.
 
   *  What is its name?
+     * pgRouting
+     * but the complete set of subproducts are:
+       * pgRouting
+       * pgRoutingLayer -- plugin for QGIS
+       * osm2pgrouting  -- to install OSM data to the database
+       * docker-pgrouting -- docker support for pgRouting & osm2pgrouting
+       * workshop -- to be used with OSGeoLive with different FOSS4G locations
   *  What is the home page URL?
+     * https://pgrouting.org/
   *  What does the application do and how does it add value to the GeoSpatial stack of software?
+     * Implements Graph algorithms, started with the focus of routing, but currently does more, like flow analysis, graph contraction, etc.
+     * Graph algorithms, normally attack problems without the (x,y) or (lat,lon) values, but with weight values of edges of a segment. This is a level of abstraction that allows geometry manipulations with out the geometry information.
   *  Does the application make use of OGC standards? Which standards? You may wish to add comments about how standards are used.
+     * No it does not.
   *  What language(s) are used in this project? (C/Java/perl/etc)
+     * C / C++ / SQL
   *  What is the dominant written language (i.e. English, French, Spanish, German, etc) of the core developers?
+     * English
   *  What type of application does this project represent(client, server, standalone, library, etc.)
+     * Library in form of PostgreSQL extension
    * Please provide the name and email address of the principal Project Owner. Ref:Project_Graduation_Checklist#board.1
 
 2. Do you anticipate your project will encounter issues addressing the criteria of the Project_Graduation_Checklist? Please explain what areas need to be addressed in order to meet this criteria.
