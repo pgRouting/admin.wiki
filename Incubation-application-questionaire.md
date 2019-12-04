@@ -1,3 +1,5 @@
+Draft
+
 Original links:
 1. https://wiki.osgeo.org/wiki/Incubator_Application_Questionnaire
 2. http://old.www.osgeo.org/incubator/process/application.html
