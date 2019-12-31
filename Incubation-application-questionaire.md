@@ -24,20 +24,26 @@ Original links:
   *  Does the application make use of OGC standards? Which standards? You may wish to add comments about how standards are used.
      * No it does not.
   *  What language(s) are used in this project? (C/Java/perl/etc)
-     * C / C++ / SQL
+     * C / C++ / SQL / python
   *  What is the dominant written language (i.e. English, French, Spanish, German, etc) of the core developers?
      * English
   *  What type of application does this project represent(client, server, standalone, library, etc.)
      * Library in form of PostgreSQL extension
+     * Add on to QGIS
+     * Conversion/loading of Geo-spacial data from Open Street Map to Postgres SQL
    * Please provide the name and email address of the principal Project Owner. Ref:Project_Graduation_Checklist#board.1
-
+     * TODO
 2. Do you anticipate your project will encounter issues addressing the criteria of the Project_Graduation_Checklist? Please explain what areas need to be addressed in order to meet this criteria.
-
+  * No
 4. Please describe any relationships to other open source projects. Ref: Project_Graduation_Checklist#Projects
+  * PostGIS: A user of pgRouting depend on postGIS
 5. Please describe any relationships with commercial companies or products. Ref: Project_Graduation_Checklist#open.2b
+  * Has been mainly supported by GeoRepublic
 6. Please describe the maturity and history of your project. For instance,
-
   *  How long has your project been producing stable releases?
+     * 2013 was the first release that organized the code between many branches
+     * 2015 started stable minor releases that reorganized and move the code from C++98 to C++11
+       * Releasing every 6 months
   *  What is the origin of your project (commercial, experimental, thesis or other higher education, government, or some other source)?
   *  How many people actively contribute (code, documentation, other?) to the project at this time? Ref: Project_Graduation_Checklist#open.2b
   *  How many people have commit access to the source code repository? Ref: Project_Graduation_Checklist#open.2b
