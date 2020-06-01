@@ -35,14 +35,16 @@ As we all know, pgRouting has 2 main branches, currently
 This functionality is very important, so I think it is good to have a next release ASAP
 
 In order to have the functionality tested by a broad number of users:
-- Add it only to the pgr_dijkstra function on Master
-  - Will cherry pick the commit and move to develop
-  - Make the release of 3.0.1 only with pgr_dijkstra function using that functionality
-  - get some feedback
 
-- On the meantime, add the functionality to other functions but in develop
-  - add the functionality of canceling the execution on all other functions (where applicable)
-  - Make the release of 3.1.0 
+
+* Add it only to the pgr_dijkstra function on Master
+  * Will cherry pick the commit and move to develop
+  * Make the release of 3.0.1 only with pgr_dijkstra function using that functionality
+  * get some feedback
+* On the meantime, add the functionality to other functions but in develop
+  * add the functionality of canceling the execution on all other functions (where applicable)
+  * Make the release of 3.1.0
+
 
 
 
