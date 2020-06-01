@@ -24,14 +24,13 @@ Mohamed Bakli found a solution to have pgRouting execution to be stopped for exa
 https://github.com/pgRouting/pgrouting/issues/232
 
 This is how it would be implemented:
-https://github.com/mahmsakr/pgrouting/blob/b9d12a5047104ee3e9271d01879277fd71d01d64/include/dijkstra/pgr_dijkstra.hpp#L57
+- https://github.com/mahmsakr/pgrouting/blob/b9d12a5047104ee3e9271d01879277fd71d01d64/include/dijkstra/pgr_dijkstra.hpp#L57
+- https://github.com/mahmsakr/pgrouting/blob/b9d12a5047104ee3e9271d01879277fd71d01d64/include/dijkstra/pgr_dijkstra.hpp#L329
 
-https://github.com/mahmsakr/pgrouting/blob/b9d12a5047104ee3e9271d01879277fd71d01d64/include/dijkstra/pgr_dijkstra.hpp#L329
 
-This are the following suggestions
-- As we all know, pgRouting has 2 main branches
-  - **master** we will be working the next micro: 3.0.1
-  - **develop** we will be working the next mini: 3.1.0
+As we all know, pgRouting has 2 main branches, currently
+  - **master** we will be for working the next micro: 3.0.1
+  - **develop** we will be for working the next mini: 3.1.0
 
 This functionality is very important, so I think it is good to have a next release ASAP
 
