@@ -3,6 +3,7 @@ Concept | value
 Number | MOTION 1
 Date of motion | June 1
 Title | Speed up Release 3.1.0
+Result |
 
  name | Vote
 |----------|---------|
