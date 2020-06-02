@@ -13,7 +13,8 @@ Result |
 | Vicky | +1 (proposed by)
 | Rohith | 
 
-
+Mail thread for comments
+https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002065.html
 
 
 I am making this motion because a minor release would be done outside of the planned dates.
@@ -59,3 +60,4 @@ So for the sake of continuous development of both open source project (pgRouting
 - Release of 3.0.1 once the PR of 1 commit (cherry pick to develop)
 - Release of 3.0.2 once the PR of 1 commit (cherry pick to develop)
 - Release of 3.1.0 once the PR of 1 commit (This is a minor and would add a new signature function overloading pgr_dijkstra, as proposed and will not affect the current functions)
+
