@@ -3,6 +3,7 @@ Concept | value
 Number | MOTION 1
 Date of motion | June 1
 Title | Speed up Release 3.1.0
+Mail Thread | [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002065.html)
 Result |
 
  name | Vote
@@ -14,7 +15,7 @@ Result |
 | Rohith | 
 
 Mail thread for comments
-https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002065.html
+
 
 
 I am making this motion because a minor release would be done outside of the planned dates.
