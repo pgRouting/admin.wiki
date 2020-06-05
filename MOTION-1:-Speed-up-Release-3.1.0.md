@@ -9,7 +9,7 @@ Result |
  name | Vote
 |----------|---------|
 | Daniel | +1
-| Cayetano |
+| Cayetano | +1
 | Regina | +1
 | Vicky | +1 (proposed by)
 | Rohith | 
