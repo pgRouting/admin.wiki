@@ -4,7 +4,7 @@ Number | MOTION 1
 Date of motion | June 1
 Title | Speed up Release 3.1.0
 Mail Thread | [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-June/002065.html)
-Result |
+Result | Pass
 
  name | Vote
 |----------|---------|
@@ -12,7 +12,7 @@ Result |
 | Cayetano | +1
 | Regina | +1
 | Vicky | +1 (proposed by)
-| Rohith | 
+| Rohith | No vote
 
 Mail thread for comments
 
