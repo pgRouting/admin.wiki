@@ -3,7 +3,7 @@ Concept | value
 Number | MOTION 2
 Date of motion | October 2, 2020
 Title | Stop 2.x series support
-Mail Thread | 
+Mail Thread | [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-October/002129.html)
 Result | 
 
  name | Vote
