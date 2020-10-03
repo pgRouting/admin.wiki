@@ -8,7 +8,7 @@ Result |
 
  name | Vote
 |----------|---------|
-| Daniel | 
+| Daniel | +0
 | Cayetano |
 | Regina | 
 | Vicky | +1 (proposed by)
