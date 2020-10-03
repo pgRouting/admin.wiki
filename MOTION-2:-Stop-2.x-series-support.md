@@ -10,7 +10,7 @@ Result |
 |----------|---------|
 | Daniel | +0
 | Cayetano |
-| Regina | 
+| Regina | +1
 | Vicky | +1 (proposed by)
 | Rohith |
 
