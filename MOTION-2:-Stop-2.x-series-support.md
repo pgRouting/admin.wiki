@@ -4,7 +4,7 @@ Number | MOTION 2
 Date of motion | October 2, 2020
 Title | Stop 2.x series support
 Mail Thread | [pgRouting-dev](https://lists.osgeo.org/pipermail/pgrouting-dev/2020-October/002129.html)
-Result | 
+Result | Pass
 
  name | Vote
 |----------|---------|
@@ -12,7 +12,7 @@ Result |
 | Cayetano | +1
 | Regina | +1
 | Vicky | +1 (proposed by)
-| Rohith |
+| Rohith | No vote
 
 I am opening this motion because its becoming too difficult to keep track of CGAL.
 
