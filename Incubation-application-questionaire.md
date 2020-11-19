@@ -3,6 +3,9 @@
 Original links:
 1. https://wiki.osgeo.org/wiki/Incubator_Application_Questionnaire
 2. http://old.www.osgeo.org/incubator/process/application.html
+  * Example https://trac.osgeo.org/osgeo/ticket/2268
+
+[TODO] copy from OSGeoLive Overview move answers to questions for 2. & cleanup
 
 ## Questions from [1]
 
