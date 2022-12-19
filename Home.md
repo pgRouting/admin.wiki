@@ -10,15 +10,11 @@ Our main page: https://pgrouting.org/
 * pgRoutingLayer - [documentation](https://github.com/pgRouting/pgRoutingLayer/wiki) - [repository](https://github.com/pgRouting/pgRoutingLayer)
 * Workshop - [The workshops](https://workshop.pgrouting.org/) - [repository](https://workshop.pgrouting.org/)
 
-## Adminstration
+## Administration
 
 ### PSC
 
 [Ocr 12, 2022](https://github.com/pgRouting/admin/blob/master/ProjectSteeringCommittee.md)
-
-### Custom CI Bot Configurations
-
-
 
 ### Projects
 
@@ -27,3 +23,5 @@ Our main page: https://pgrouting.org/
 ### RFC
 
 [RFC list](https://github.com/pgRouting/admin/tree/master/RFC)
+
+### Custom CI Bot Configurations
