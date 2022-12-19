@@ -74,6 +74,7 @@ sudo usermod -G wheel gha-pgrouting
 sudo su gha-pgrouting
 cd ~/
 #follow directions here - https://github.com/pgrouting/settings/actions/runners/new
+# make sure to toggle to Linux x64
 # make sure to add label centos-7 gcc-4.8.5
 # to run once to test
 sh run.sh
