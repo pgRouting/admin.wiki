@@ -59,9 +59,16 @@ systemctl enable sshd
 mkdir ~/.ssh
 #add public keys to authorized_keys
 ```
+## Update config of Default
+1. Change permissions of Default runner group https://github.com/organizations/pgRouting/settings/actions/runner-groups/1
+to allow running on public repositiories 
+
+2. Set to allow on public repositories but only selected repositories
+Pick pgrouting and gsoc-pgRouting
 
 ## setup as a runner
 ```
+# in root@osgeo8-centtie-7-pgrouting
 sudo useradd gha-pgrouting
 sudo usermod -G wheel gha-pgrouting
 sudo su gha-pgrouting
