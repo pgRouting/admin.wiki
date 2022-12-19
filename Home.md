@@ -25,3 +25,5 @@ Our main page: https://pgrouting.org/
 [RFC list](https://github.com/pgRouting/admin/tree/master/RFC)
 
 ### Custom CI Bot Configurations
+
+* [[CI:-Centos-7-GHA-runner]]
