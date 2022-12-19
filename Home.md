@@ -14,8 +14,7 @@ Our main page: https://pgrouting.org/
 
 ### PSC
 
-[Jun 12, 2013](https://github.com/pgRouting/website/commit/c2c0574e329238129f1eec88dae145cf40b855db)
- **Due to members inactivity the project steering committee is currently not operating.**
+[Ocr 12, 2022](https://github.com/pgRouting/admin/blob/master/ProjectSteeringCommittee.md)
 
 
 ### Projects
